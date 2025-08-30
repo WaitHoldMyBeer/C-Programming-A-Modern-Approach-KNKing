@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "quicksort.h": "c",
+        "string.h": "c",
+        "ctype.h": "c"
+    }
+}

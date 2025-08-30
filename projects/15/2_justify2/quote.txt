@@ -1,0 +1,5 @@
+C   is a quirky, flaws, and an enormous success. Although    accidents of   history surely   helped, it evidentlyasdfasdfasdfasdfasdf satisfied a need    for a system  implementation  
+ language efficient  enought to    displace     assembly language, yet sufficiently abstract
+  and fluent to describe algorithms  and   interactions     in   a wide  variety of environments  
+  
+    --    Dennis M. Ritchievc 
